@@ -1,6 +1,7 @@
 import React from 'react'
 import { PRODUCTS } from '../../products'
 import Product from './Products'
+import "./shop.css"
 
 const Shop = () => {
   return (

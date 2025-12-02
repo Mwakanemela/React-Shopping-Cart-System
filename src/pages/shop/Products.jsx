@@ -11,7 +11,10 @@ const Product = (props) => {
         </div>
         <div className='product-details'>
           <h2>{productName}</h2>   
-          <p>{price }</p>
+          <p>K{price }</p>
+        </div>
+        <div className='add-to-cart-btn-container'>
+          <button className='add-to-cart-btn'>Add To Cart</button>
         </div>
     </div>
   )
