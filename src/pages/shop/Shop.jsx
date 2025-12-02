@@ -1,9 +1,18 @@
 import React from 'react'
+import { PRODUCTS } from '../../products'
+import Product from './Products'
 
 const Shop = () => {
   return (
-    <div>
-      Shop
+    <div className='shop'>
+      <div className='shop-title'>
+        <h1>Online Shop</h1>
+      </div>
+      <div className='products'>
+        {PRODUCTS.map((product)=> (
+            <Product data={product}/>
+        ))}
+      </div>
     </div>
   )
 }
