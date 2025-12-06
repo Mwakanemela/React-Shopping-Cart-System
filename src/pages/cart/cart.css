@@ -44,6 +44,35 @@
     margin: 1.2rem;
 }
 
+.countHandler button {
+    width: 10%;
+    padding: 5px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.countHandler input {
+    width: 20%;
+    padding: 5px;
+}
+
+.checkout button {
+    border: none;
+    background-color: black;
+    padding: 10px;
+    color: white;
+    margin: 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.checkout p {
+    margin-top: 1.2rem;
+}
+.checkout button:hover {
+    background-color: rgba(24, 23, 23, 0.8);
+}
 @media (min-width: 700px) {
     .cart-item {
         width: 50%; 
