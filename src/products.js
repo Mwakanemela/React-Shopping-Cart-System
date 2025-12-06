@@ -43,13 +43,13 @@ export const PRODUCTS = [
         id: 6,
         productName: "Beach Glasses",
         price: 1000,
-        productImage: product1
+        productImage: product6
     },
     {
         id: 7,
         productName: "To Run Shirt",
         price: 5000,
-        productImage: product1
+        productImage: product7
     },
     {
         id: 8,
