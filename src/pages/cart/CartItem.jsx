@@ -10,7 +10,7 @@ const CartItem = (props) => {
       </div>
       <div className="description">
         <p><b>{productName}</b></p>
-        <p>K{price}</p>
+        <p className='price'>K{price}</p>
       </div>
     </div>
   )
